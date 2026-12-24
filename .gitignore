@@ -1,0 +1,6 @@
+work/
+ingest/
+.venv/
+__pycache__/
+~$*
+.DS_Store

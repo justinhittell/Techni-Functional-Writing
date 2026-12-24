@@ -1,0 +1,44 @@
+{
+  "required_sections": {
+    "functional": [
+      "Summary",
+      "Scope",
+      "Requirements",
+      "Process",
+      "Key decisions",
+      "Test scenarios",
+      "Known limits",
+      "Open questions",
+      "Sign-off"
+    ],
+    "erd": [
+      "Summary",
+      "Goals",
+      "Non-goals",
+      "Design",
+      "Field mapping",
+      "Key decisions",
+      "Error handling",
+      "Security",
+      "Known limits",
+      "Test scenarios",
+      "Traceability",
+      "Open questions",
+      "Sign-off"
+    ]
+  },
+  "banned": {
+    "—": "Em dash",
+    "\\b(seamless(ly)?|robust|leverag(e|es|ing)|empower(s|ing)?|cutting-edge|game-chang\\w+|delv(e|es|ing)|holistic|elevat(e|es|ing)|streamlin(e|es|ed|ing)|effortless(ly)?|unlock(s|ing)?|best-in-class|world-class)\\b": "Marketing or AI wording",
+    "\\bnot (just|only|merely)\\b[^.|\\n]{0,80}\\bbut\\b": "\"Not just X but Y\" phrasing",
+    "\\b(in today's|it is important to note|it's worth noting|at its core|in conclusion)\\b": "Filler phrase",
+    "\\b(by signing|signature confirms|you are approving|what you are approving)\\b": "Explains the sign-off, which is implied"
+  },
+  "private": {
+    "[\\w.+-]+@[\\w-]+\\.[\\w.]+": "Email address",
+    "\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b": "IP address",
+    "https?://[^\\s|)]+": "Link, check readers can open it"
+  },
+  "max_heading_words": 6,
+  "max_sentence_words": 32
+}

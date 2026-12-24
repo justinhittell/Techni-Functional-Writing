@@ -1,0 +1,18 @@
+{
+  "font": "Calibri",
+  "accent": "1F5C7A",
+  "text": "1F2933",
+  "muted": "5B6770",
+  "rule": "C9D3DA",
+  "placeholder_fill": "FFF0C2",
+  "body_pt": 11,
+  "table_pt": 10,
+  "title_pt": 28,
+  "heading1_pt": 15,
+  "heading2_pt": 12,
+  "page_width_in": 8.5,
+  "page_height_in": 11,
+  "margin_side_in": 0.875,
+  "margin_top_in": 0.8,
+  "margin_bottom_in": 0.75
+}
